@@ -6,7 +6,7 @@
     },
     "malware": {
       "description": "Malware distribution, payload hosting, exploit delivery, and command-and-control infrastructure",
-      "default_sources": ["urlhaus_malware"]
+      "default_sources": ["netapi_malware"]
     },
     "shortener-loop": {
       "description": "Public URL shorteners used to hide redirect chains or obscure the final destination",
@@ -55,11 +55,11 @@
     }
   },
   "sources": {
-    "urlhaus_malware": {
+    "netapi_malware": {
       "enabled": true,
       "category": "malware",
       "severity": "high",
-      "url": "https://urlhaus.abuse.ch/downloads/hostfile/"
+      "url": "https://netapi.com/api2/netapi-compromised-domains-short-hosts.txt"
     },
     "url_shorteners": {
       "enabled": true,
