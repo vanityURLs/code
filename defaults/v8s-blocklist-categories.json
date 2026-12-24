@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "categories": {
     "phishing": {
-      "description": "Fake login pages, credential theft, and brand impersonation"
+      "description": "Fake login pages, credential theft, and brand impersonation",
+      "default_sources": ["cert_pl_phishing"]
     },
     "malware": {
-      "description": "Malware distribution, payload hosting, exploit delivery, and command-and-control infrastructure",
-      "default_sources": ["urlhaus_malware"]
+      "description": "Malware distribution, payload hosting, exploit delivery, and command-and-control infrastructure"
     },
     "shortener-loop": {
       "description": "Public URL shorteners used to hide redirect chains or obscure the final destination",
@@ -55,11 +55,11 @@
     }
   },
   "sources": {
-    "urlhaus_malware": {
+    "cert_pl_phishing": {
       "enabled": true,
-      "category": "malware",
+      "category": "phishing",
       "severity": "high",
-      "url": "https://urlhaus.abuse.ch/downloads/hostfile/"
+      "url": "https://hole.cert.pl/domains/v2/domains_hosts.txt"
     },
     "url_shorteners": {
       "enabled": true,
